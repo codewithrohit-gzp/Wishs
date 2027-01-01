@@ -4,5 +4,6 @@ import tailwindcss from "@tailwindcss/vite";
 
 export default defineConfig({
   plugins: [react(), tailwindcss()],
-  base: "/Wishs/",
+  // Relative, so the same build works at a domain root (Netlify) and under /Wishs/ (GitHub Pages).
+  base: "./",
 });
